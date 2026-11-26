@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
   wokwi_id:     481603858655680513       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        ""                        # hex_to_7segm
-  author:       ""                        # C Alvarez, I Castilo, F Pontecorvo
+  title:        "hex_to_7segm"                        # 
+  author:       "C Alvarez, I Castilo, F Pontecorvo"                        # 
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""                        # Hexadecimal to 7 segments converter
+  description:  "Hexadecimal to 7 segments converter"                        # 
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
