@@ -1,12 +1,12 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     481603858655680513       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        "hex_to_7segm"                        # 
+  wokwi_id:     482350227766818817       # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title:        "Phase_Control_SCR"                        # 
   author:       "C Alvarez, I Castilo, F Pontecorvo"                        # 
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Hexadecimal to 7 segments converter"                        # 
+  description:  "This circuit controls trigger angle for SCR, it allows obtain a voltage for DC or AC monophase motors"                        # 
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     6000000       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
@@ -16,23 +16,23 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "I0"
-  ui[1]: "I1"
-  ui[2]: "I2"
-  ui[3]: "I3"
-  ui[4]: ""
-  ui[5]: ""
+  ui[0]: "Increasing Voltage"
+  ui[1]: "Decrease Voltage"
+  ui[2]: "Cx0 input"
+  ui[3]: ""
+  ui[4]: "120/100 kHz input"
+  ui[5]: "Output Enable"
   ui[6]: ""
   ui[7]: ""
 
   # Outputs
-  uo[0]: "O0"
-  uo[1]: "O1"
-  uo[2]: "O2"
-  uo[3]: "O3"
-  uo[4]: "O4"
-  uo[5]: "O5"
-  uo[6]: "O6"
+  uo[0]: "a segment"
+  uo[1]: "b segment"
+  uo[2]: "c segment"
+  uo[3]: "e segment"
+  uo[4]: "f segment"
+  uo[5]: "g segment"
+  uo[6]: "Output trigger pulse"
   uo[7]: ""
 
   # Bidirectional pins
